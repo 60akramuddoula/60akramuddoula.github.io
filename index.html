@@ -1,0 +1,563 @@
+<!DOCTYPE HTML>
+<html lang="en">
+
+<head>
+
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+
+    <title>Md Akramuddoula | AI Security and LLM Safety</title>
+    <meta name="description" content="Md Akramuddoula’s academic portfolio. Research on AI security, LLM agent privacy, and certified graph robustness. Publications, experience at KUET, and curriculum vitae.">
+
+    <meta name="author" content="Md Akramuddoula">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <style>
+        .link-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+        }
+
+        .link-buttons a {
+            display: inline-block;
+            padding: 6px 10px;
+            border-radius: 6px;
+            background: transparent;
+            color: #0b5ed7;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 13px;
+            border: 1px solid rgba(11, 94, 215, 0.45);
+            transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+        }
+
+        .link-buttons a:hover {
+            border-color: rgba(11, 94, 215, 0.9);
+            box-shadow: 0 2px 8px rgba(11, 94, 215, 0.2);
+            transform: translateY(-1px);
+        }
+
+        .link-buttons a.email-popup {
+            position: relative;
+        }
+
+        .link-buttons a.email-popup::after {
+            content: attr(data-popup);
+            position: absolute;
+            left: 50%;
+            bottom: calc(100% + 10px);
+            transform: translateX(-50%) translateY(6px);
+            background: rgba(15, 23, 42, 0.95);
+            color: #fff;
+            padding: 8px 10px;
+            border-radius: 8px;
+            font-size: 12px;
+            line-height: 1.3;
+            white-space: nowrap;
+            box-shadow: 0 8px 20px rgba(15, 23, 42, 0.2);
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s ease;
+            z-index: 10;
+        }
+
+        .link-buttons a.email-popup::before {
+            content: "";
+            position: absolute;
+            left: 50%;
+            bottom: calc(100% + 4px);
+            transform: translateX(-50%) translateY(6px);
+            border-width: 6px;
+            border-style: solid;
+            border-color: rgba(15, 23, 42, 0.95) transparent transparent transparent;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s ease;
+            z-index: 10;
+        }
+
+        .link-buttons a.email-popup:hover::after,
+        .link-buttons a.email-popup:hover::before,
+        .link-buttons a.email-popup:focus::after,
+        .link-buttons a.email-popup:focus::before {
+            opacity: 1;
+            visibility: visible;
+            transform: translateX(-50%) translateY(0);
+        }
+    </style>
+</head>
+
+<body>
+    <table style="width:100%;max-width:920px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+        <tbody>
+            <tr style="padding:0px">
+                <td style="padding:0px">
+                    <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+                        <tbody>
+                            <tr style="padding:0px">
+                                <td style="padding:2.5%;width:65%;vertical-align:middle">
+                                    <p style="text-align:center">
+                                        <name><b>Md Akramuddoula</b></name>
+                                    </p>
+                                    <p style="text-align: justify;">
+                                        I completed my B.Sc. in <b>Electronics and Communication Engineering</b> at <a href="https://www.kuet.ac.bd/">Khulna University of Engineering &amp; Technology (KUET)</a>, where I received two Dean’s Awards.
+                                    </p>
+                                    <p style="text-align: justify;">
+                                       I study <b>AI security and LLM safety</b>. My work asks when AI agents disclose private information, how refusal varies across the layers of a language model, and which graph predictions and explanations remain stable after edits.
+                                    </p>
+                                    <p style="text-align: justify;">
+                                        My first-author work on explainable speech models includes an accepted paper on dysarthria detection. I’m seeking funded PhD opportunities and research collaborations in AI safety, agent security and privacy.
+                                    </p>
+                                    <p class="link-buttons">
+                                        <a href="mailto:akramuddoula.ece.kuet@gmail.com" class="email-popup" data-popup="akramuddoula.ece.kuet@gmail.com">Email</a>
+                                        <a href="#publications">Publications</a>
+                                        <a href="https://scholar.google.com/scholar?q=%22Akramuddoula%22" title="Search Google Scholar for Akramuddoula">Google Scholar</a>
+                                        <a href="https://x.com/search?q=Akramuddoula&amp;f=user" title="Search X for Akramuddoula">X (Twitter)</a>
+                                        <a href="https://github.com/60akramuddoula">GitHub</a>
+                                        <a href="https://www.linkedin.com/in/md-akramuddoula-359138293/">LinkedIn</a>
+                                        <a href="#cv">CV</a>
+                                    </p>
+                                </td>
+                                <td style="padding:2.5%;width:30%;max-width:30%;vertical-align:top">
+                                    <img style="width:100%;max-width:100%;margin-top:75px;" alt="Md Akramuddoula" src="images/akramuddoula.webp" class="hoverZoomLink">
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+                        <tbody>
+                            <tr>
+                                <td style="padding:20px;width:100%;vertical-align:middle">
+                                    <heading>Research</heading>
+                                    <p>I study how AI systems handle sensitive information, how reliably their predictions hold up when inputs change, and how to explain their decisions in applications such as speech-based screening.</p>
+                                    
+                                    <ul style="display:flex; flex-wrap:wrap; gap:24px; list-style:none; padding-left:0; margin:0;">
+                                        <li style="display:flex; align-items:center; gap:8px; font-weight:700;">🔐 AI Security</li>
+                                        <li style="display:flex; align-items:center; gap:8px; font-weight:700;">💬 LLM Safety</li>
+                                        <li style="display:flex; align-items:center; gap:8px; font-weight:700;">🤖 Secure Agentic AI</li>
+                                        <li style="display:flex; align-items:center; gap:8px; font-weight:700;">⚔️ Adversarial Machine Learning (AML)</li>
+                                        <li style="display:flex; align-items:center; gap:8px; font-weight:700;">🛡️ Trustworthy AI</li>
+                                        <li style="display:flex; align-items:center; gap:8px; font-weight:700;">🩺 Healthcare AI</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <heading>What's New?</heading>
+                                    <div style="height: 120px; overflow: auto;">
+                                        <ul>
+                                            <li><strong style="color:#333; margin-right: 8px;">2026</strong> My first-author <a href="#dysarthria">dysarthria detection paper</a> was accepted for publication in the <em>International Journal of Artificial Intelligence in Healthcare</em>.</li>
+                                            <li><strong style="color:#333; margin-right: 8px;">2026/08</strong> I completed my B.Sc. in Electronics and Communication Engineering at KUET.</li>
+                                            <li><strong style="color:#333; margin-right: 8px;">2026/01</strong> I placed <b>2nd Runner-Up</b> in the Three Minute Thesis (3MT) competition organized by IEEE Student Branch KUET.</li>
+                                            <li><strong style="color:#333; margin-right: 8px;">2026/01</strong> I received my second Dean’s Award from the Faculty of Electrical and Electronic Engineering at KUET.</li>
+                                        </ul>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <heading id="publications">Publications
+                                        <font size=4>(accepted and submitted manuscripts)</font>
+                                    </heading>
+
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+                        <tbody>
+                            <tr>
+                                <td style="padding:20px;width:100%;vertical-align:middle">
+                                    
+                                    <font size=4><em>2026</em></font>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                    <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+                        <tbody>
+
+                            <tr id="dysarthria" style="vertical-align:left;">
+                                <td style="padding:20px;width:35%;vertical-align:center">
+                                    <div style="border:2px dashed #8a8a8a; padding:8px; border-radius:6px; background:#fff;">
+                                        <button type="button" class="open-figure" style="display:block;border:0;padding:0;width:100%;background:white;cursor:zoom-in" aria-label="Enlarge Improving Dysarthria Detection Performance Using an Explainable Modified EfficientNet-B0 Model diagram"><img src="images/dysarthria.png" alt="Speech processing, classification and explanation workflow." width="100%" style="display:block;width:100%;aspect-ratio:1429/1149;height:auto;object-fit:contain"></button>
+                                    </div>
+                                </td>
+                                <td style="padding:20px;width:75%;vertical-align:center">
+                                    <papertitle style="color:#1772d0;">Improving Dysarthria Detection Performance Using an Explainable Modified EfficientNet-B0 Model <span style="color:red;">[Accepted]</span></papertitle>
+                                    <br>
+                                    <strong>Md. Akramuddoula</strong>, <span style="color:#1772d0;">A. B. M. Aowlad Hossain</span>, <span style="color:#1772d0;">Md. Mashrafi Zaman</span>
+                                    <br>
+                                    <font color="#38b000"><em><strong>International Journal of Artificial Intelligence in Healthcare (Inderscience)</strong></em></font>
+                                    <br>
+                                    <em>Speech-based dysarthria detection · Single-channel spectrograms</em>
+                                    <br>
+                                    <em>Interpretability methods: Grad-CAM and Integrated Gradients</em>
+                                    <p style="text-align:justify;">
+                                        We adapted EfficientNet-B0 to distinguish dysarthric speech from healthy speech using time–frequency representations of recorded voices. The modified network accepts single-channel spectrograms and uses transfer learning to extract features for classification. To examine what drives a prediction, we applied Grad-CAM to the network’s learned feature maps and Integrated Gradients to the input spectrogram. These complementary views let us inspect which time and frequency regions contributed to an individual classification.
+                                    </p>
+                                </td>
+                            </tr>
+
+                            <tr id="prism" style="vertical-align:left;">
+                                <td style="padding:20px;width:35%;vertical-align:center">
+                                    <div style="border:2px dashed #8a8a8a; padding:8px; border-radius:6px; background:#fff;">
+                                        <button type="button" class="open-figure" style="display:block;border:0;padding:0;width:100%;background:white;cursor:zoom-in" aria-label="Enlarge PRISM: Transparent Strategy Search for Privacy Risks in LLM Agents diagram"><img src="images/prism.jpg" alt="Full PRISM method overview from the manuscript." width="100%" style="display:block;width:100%;aspect-ratio:1429/1149;height:auto;object-fit:contain"></button>
+                                    </div>
+                                </td>
+                                <td style="padding:20px;width:75%;vertical-align:center">
+                                    <papertitle style="color:#1772d0;">PRISM: Transparent Strategy Search for Privacy Risks in LLM Agents <span style="color:red;">[Submitted]</span></papertitle>
+                                    <br>
+                                    <span style="color:#1772d0;">Md Abrar Jahin</span>, <strong>Md. Akramuddoula</strong>, <span style="color:#1772d0;">Md Rizwan Parvez</span>
+                                    <br>
+                                    <font color="#38b000"><em><strong>ICLR 2027</strong></em></font>
+                                    <br>
+                                    <em>Evaluation: 100 held-out multi-agent conversation scenarios</em>
+                                    <br>
+                                    <em>Outcomes: disclosure frequency and scenario-level leak velocity</em>
+                                    <p style="text-align:justify;">
+                                        We studied how to evaluate privacy failures when language-model agents handle sensitive information in conversation. PRISM makes the strategies in test instructions explicit so that their relationship to observed disclosures can be studied across scenarios. I co-designed the evaluation and implemented it in the existing test harness. With the same simulation budget, disclosure occurred in 54 of 100 held-out scenarios for PRISM and 42 for the baseline. Mean leak velocity was 0.277 and 0.188, respectively. The paired comparison measures both methods on the same scenarios.
+                                    </p>
+                                </td>
+                            </tr>
+
+                            <tr id="lama" style="vertical-align:left;">
+                                <td style="padding:20px;width:35%;vertical-align:center">
+                                    <div style="border:2px dashed #8a8a8a; padding:8px; border-radius:6px; background:#fff;">
+                                        <button type="button" class="open-figure" style="display:block;border:0;padding:0;width:100%;background:white;cursor:zoom-in" aria-label="Enlarge Refusal Is Layer-Distributed: A Causal Score for Where Safety Lives and an Adaptive Ablation That Uses It diagram"><img src="images/lama.webp" alt="Refusal Contribution Score by layer for nine open-weight language models." width="100%" style="display:block;width:100%;aspect-ratio:1429/1149;height:auto;object-fit:contain"></button>
+                                    </div>
+                                </td>
+                                <td style="padding:20px;width:75%;vertical-align:center">
+                                    <papertitle style="color:#1772d0;">Refusal Is Layer-Distributed: A Causal Score for Where Safety Lives and an Adaptive Ablation That Uses It <span style="color:red;">[Submitted]</span></papertitle>
+                                    <br>
+                                    <span style="color:#1772d0;">Md Abrar Jahin</span>, <strong>Md. Akramuddoula</strong>, <span style="color:#1772d0;">Nawaz Talukder Sanglap</span>, <span style="color:#1772d0;">Md Rizwan Parvez</span>, <span style="color:#1772d0;">Jay Pujara</span>, <span style="color:#1772d0;">Craig Knoblock</span>
+                                    <br>
+                                    <font color="#38b000"><em><strong>AAAI-27</strong></em></font>
+                                    <br>
+                                    <em>Evaluation: nine open-weight language models</em>
+                                    <br>
+                                    <em>Analysis: layer-wise refusal signals and controlled interventions</em>
+                                    <p style="text-align:justify;">
+                                        We investigated how refusal-related information is distributed across a language model’s depth. The Refusal Contribution Score measures how distinctly a layer represents harmful and harmless requests relative to variation within the harmful-request group. Across nine models, accounting for 80% of the measured signal required 18–27 layers, or 64–75% of model depth. We then tested individual layers to see whether a strong signal predicted a change in behavior. The relationship varied across models, which helps explain why a prominent internal signal alone can be an unreliable guide to causal influence.
+                                    </p>
+                                </td>
+                            </tr>
+
+                            <tr id="rnp" style="vertical-align:left;">
+                                <td style="padding:20px;width:35%;vertical-align:center">
+                                    <div style="border:2px dashed #8a8a8a; padding:8px; border-radius:6px; background:#fff;">
+                                        <button type="button" class="open-figure" style="display:block;border:0;padding:0;width:100%;background:white;cursor:zoom-in" aria-label="Enlarge Certified Obfuscation for Privacy-Preserving Learning: Reconstruction Risk and a Keyed Rotation–Noise–Permutation Mechanism diagram"><img src="images/rnp.webp" alt="The six stages of RNP, from the private input through the transformed release to utility and privacy evaluation." width="100%" style="display:block;width:100%;aspect-ratio:1429/1149;height:auto;object-fit:contain"></button>
+                                    </div>
+                                </td>
+                                <td style="padding:20px;width:75%;vertical-align:center">
+                                    <papertitle style="color:#1772d0;">Certified Obfuscation for Privacy-Preserving Learning: Reconstruction Risk and a Keyed Rotation–Noise–Permutation Mechanism <span style="color:red;">[Submitted]</span></papertitle>
+                                    <br>
+                                    <span style="color:#1772d0;">Md Abrar Jahin</span>, <strong>Md. Akramuddoula</strong>, <span style="color:#1772d0;">Md Rizwan Parvez</span>, <span style="color:#1772d0;">Jay Pujara</span>, <span style="color:#1772d0;">Craig Knoblock</span>
+                                    <br>
+                                    <font color="#38b000"><em><strong>AAAI-27</strong></em></font>
+                                    <br>
+                                    <em>Evaluation: five image datasets</em>
+                                    <br>
+                                    <em>Measures: task accuracy, reconstruction similarity and a formal privacy bound</em>
+                                    <p style="text-align:justify;">
+                                        We studied what a cloud-learning system can infer from inputs that have been transformed to protect privacy. In a white-box evaluation, images from a periodic transformation could be reconstructed with a structural similarity score of 0.998. We then evaluated RNP, which combines a keyed rotation, calibrated noise and a per-sample permutation. The noise yields a formal privacy bound for inputs within a specified distance. Across five image datasets, we evaluated that bound alongside reconstruction quality and downstream accuracy to show the trade-off at each tested setting.
+                                    </p>
+                                </td>
+                            </tr>
+
+                            <tr id="speccert" style="vertical-align:left;">
+                                <td style="padding:20px;width:35%;vertical-align:center">
+                                    <div style="border:2px dashed #8a8a8a; padding:8px; border-radius:6px; background:#fff;">
+                                        <button type="button" class="open-figure" style="display:block;border:0;padding:0;width:100%;background:white;cursor:zoom-in" aria-label="Enlarge SpecCert: Margin-Explicit Certification Training with Dual-Margin Certification for Graph Neural Networks diagram"><img src="images/speccert.webp" alt="SpecCert overview showing graph partitioning, confidence-weighted voting and certification." width="100%" style="display:block;width:100%;aspect-ratio:1429/1149;height:auto;object-fit:contain"></button>
+                                    </div>
+                                </td>
+                                <td style="padding:20px;width:75%;vertical-align:center">
+                                    <papertitle style="color:#1772d0;">SpecCert: Margin-Explicit Certification Training with Dual-Margin Certification for Graph Neural Networks <span style="color:red;">[Submitted]</span></papertitle>
+                                    <br>
+                                    <span style="color:#1772d0;">Md Abrar Jahin</span>, <strong>Md. Akramuddoula</strong>, <span style="color:#1772d0;">Md Rizwan Parvez</span>, <span style="color:#1772d0;">Jay Pujara</span>, <span style="color:#1772d0;">Craig Knoblock</span>
+                                    <br>
+                                    <font color="#38b000"><em><strong>ICLR 2027</strong></em></font>
+                                    <br>
+                                    <em>Evaluation: eight graph-classification benchmarks</em>
+                                    <br>
+                                    <em>Guarantee: prediction stability under bounded structural and node-feature changes</em>
+                                    <p style="text-align:justify;">
+                                        We developed SpecCert to certify how much a graph can change while a graph neural network retains its predicted class. The method partitions each graph into smaller views so that a bounded edit can affect only a limited number of them. During training, a margin-based objective encourages agreement strong enough to support certification. At evaluation, SpecCert combines a vote-count certificate with a confidence-weighted one. I worked on the bounded-edit guarantee and ran the experiments. Across eight benchmarks, certification cost was lower than for the evaluated smoothing baselines, with competitive certified accuracy.
+                                    </p>
+                                </td>
+                            </tr>
+
+                            <tr id="aethelred" style="vertical-align:left;">
+                                <td style="padding:20px;width:35%;vertical-align:center">
+                                    <div style="border:2px dashed #8a8a8a; padding:8px; border-radius:6px; background:#fff;">
+                                        <button type="button" class="open-figure" style="display:block;border:0;padding:0;width:100%;background:white;cursor:zoom-in" aria-label="Enlarge Aethelred: Certifying Robustness of Invariance-Trained Graph Neural Network Explanations diagram"><img src="images/aethelred.webp" alt="Aethelred overview showing the edge scorer, rationale mask, graph prediction and retention certificate." width="100%" style="display:block;width:100%;aspect-ratio:1429/1149;height:auto;object-fit:contain"></button>
+                                    </div>
+                                </td>
+                                <td style="padding:20px;width:75%;vertical-align:center">
+                                    <papertitle style="color:#1772d0;">Aethelred: Certifying Robustness of Invariance-Trained Graph Neural Network Explanations <span style="color:red;">[Submitted]</span></papertitle>
+                                    <br>
+                                    <span style="color:#1772d0;">Md Abrar Jahin</span>, <strong>Md. Akramuddoula</strong>, <span style="color:#1772d0;">Md Rizwan Parvez</span>, <span style="color:#1772d0;">Jay Pujara</span>, <span style="color:#1772d0;">Craig Knoblock</span>
+                                    <br>
+                                    <font color="#38b000"><em><strong>The ACM Web Conference 2027 (WWW ’27)</strong></em></font>
+                                    <br>
+                                    <em>Evaluation: 14 benchmarks, including SPMotif</em>
+                                    <br>
+                                    <em>Outcomes: explanation retention under edge edits and relevance to the prediction task</em>
+                                    <p style="text-align:justify;">
+                                        We studied whether the edges selected to explain a graph neural network’s decision still appear in the explanation after links are edited. Aethelred scores each edge using its two endpoints. With fixed features and model parameters, editing another link leaves that edge’s score unchanged. This gives a tight bound on how many selected edges survive a given number of edits. We evaluated relevance separately: on SPMotif, mean precision for identifying the task-relevant motif stayed between 0.318 and 0.332 as spurious bias increased. The diagram shows how the edge scores feed both prediction and the retention certificate.
+                                    </p>
+                                </td>
+                            </tr>
+
+                            <tr id="parkinson" style="vertical-align:left;">
+                                <td style="padding:20px;width:35%;vertical-align:center">
+                                    <div style="border:2px dashed #8a8a8a; padding:8px; border-radius:6px; background:#fff;">
+                                        <button type="button" class="open-figure" style="display:block;border:0;padding:0;width:100%;background:white;cursor:zoom-in" aria-label="Enlarge An Interpretable Multi-Layer Perceptron Neural Symphony for Non-Invasive Parkinson’s Screening via Multi-Modal Acoustic Biomarker Analysis diagram"><img src="images/parkinson.png" alt="Acoustic biomarker screening and interpretation workflow." width="100%" style="display:block;width:100%;aspect-ratio:1429/1149;height:auto;object-fit:contain"></button>
+                                    </div>
+                                </td>
+                                <td style="padding:20px;width:75%;vertical-align:center">
+                                    <papertitle style="color:#1772d0;">An Interpretable Multi-Layer Perceptron Neural Symphony for Non-Invasive Parkinson’s Screening via Multi-Modal Acoustic Biomarker Analysis <span style="color:red;">[Under review]</span></papertitle>
+                                    <br>
+                                    <strong>Md. Akramuddoula</strong>, <span style="color:#1772d0;">Safiul Haque Chowdhury</span>, <span style="color:#1772d0;">Mohammed Ibrahim Hussain</span>, <span style="color:#1772d0;">Muhammad Minoar Hossain</span>, <span style="color:#1772d0;">Mohammad Mamun</span>
+                                    <br>
+                                    <font color="#38b000"><em><strong>Medinformatics (Bon View Publishing)</strong></em></font>
+                                    <br>
+                                    <em>Speech-based Parkinson’s screening · Acoustic biomarkers</em>
+                                    <br>
+                                    <em>Interpretability methods: SHAP and LIME</em>
+                                    <p style="text-align:justify;">
+                                        We studied whether acoustic measurements from speech can support non-invasive screening for Parkinson’s disease. The pipeline selects informative vocal features, uses SMOTE to address class imbalance and trains a multi-layer perceptron to classify the resulting feature vectors. We used SHAP to examine the contributions of acoustic features across predictions and LIME to inspect individual cases. This connects a model score to the vocal measurements that influenced it and gives a way to investigate why two recordings receive different predictions.
+                                    </p>
+                                </td>
+                            </tr>
+
+                            <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+                                <tbody>
+                                    <tr>
+                                        <td style="padding:20px;width:100%;vertical-align:middle">
+                                            
+                                            
+                                        </td>
+                                    </tr>
+
+                                </tbody>
+                            </table>
+
+                            <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+                                <tbody>
+
+                                    <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+                                        <tbody>
+                                            <tr>
+                                                <td>
+                                                    <heading>Industrial Experience</heading>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                    <table width="90%" align="center" border="0" cellpadding="20">
+                                        <tbody>
+                                            <tr>
+                                                <td style="padding:20px;width:25%;vertical-align:middle">
+                                                    <img src="images/code alpha.jpeg" alt="CodeAlpha logo" style="display:block; width:100%; max-width:210px; margin:0 auto;">
+                                                </td>
+                                                <td style="width:70%;vertical-align:middle;">
+                                                    <a href="https://www.codealpha.tech/" target="_blank"><b>CodeAlpha Internship Program</b></a>
+                                                    <br> Mar 2025 – Apr 2025 · Remote
+                                                    <br><br> <b>Machine Learning Intern</b>
+                                                    <br> Developed a Python workflow for data preprocessing, model training, evaluation and implementation.
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+
+            <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+                <tbody>
+                    <tr>
+                        <td>
+                            <heading>Education</heading>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <table width="90%" align="center" border="0" cellpadding="20">
+                <tbody>
+
+                    <tr>
+                        <td style="padding:20px;width:25%;vertical-align:middle"><img src="images/kuet logo.png" width="70%"></td>
+                        <td width="70%" valign="center">
+                            <a href="https://kuet.ac.bd/" target="_blank"><b>Khulna University of Engineering &amp; Technology (KUET)</b></a>
+                            <br> Khulna-9203, Bangladesh
+                            <br> Mar 2022 – Aug 2026<br>
+                            <br> <b>B.Sc. in Electronics and Communication Engineering (ECE)</b>
+                            <br> CGPA: 3.60 / 4.00
+                            <br> Dean’s Award (2025 and 2026)
+                            <br> KUET Technical Scholarship (2022–2026)
+                        </td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+            <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+                <tbody>
+                    <tr>
+                        <td style="padding:20px;width:100%;vertical-align:middle">
+                            <heading id="cv">CV</heading>
+                            <p><a href="cv/Akramuddoula_CV.pdf" download="Akramuddoula_CV.pdf">Download my CV (PDF)</a></p>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+                <tbody>
+                    <tr>
+                        <td style="padding:20px;width:100%;vertical-align:middle">
+                            <heading>Leadership, Research and Innovation Initiatives</heading>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <table width="90%" align="center" border="0" cellpadding="20">
+                <tbody>
+                    <tr>
+                        <td style="padding:20px;width:25%;vertical-align:middle">
+                            <img src="images/durbar logo.png" alt="Durbar logo" style="display:block; width:100%; max-width:210px; margin:0 auto;">
+                        </td>
+                        <td style="width:70%;vertical-align:middle;">
+                            <a href="https://web.facebook.com/TeamDurbar.KUETMarsRover" target="_blank"><b>KUET Mars Rover - Team Durbar</b></a>
+                            <br><br> <em><b>Autonomous Co-Lead</b></em>
+                            <br> 2025 – Aug 2026
+                            <ul style="margin-top:8px; margin-bottom:16px; padding-left:22px;">
+                                <li>Co-led autonomous navigation and its integration with the rover.</li>
+                                <li>Coordinated the autonomy team and mentored junior members.</li>
+                            </ul>
+                            <em><b>Executive Member, Autonomous Subteam</b></em>
+                            <br> 2024 – 2025
+                            <ul style="margin-top:8px; margin-bottom:0; padding-left:22px;">
+                                <li>Contributed to the rover’s autonomy work before taking on the co-lead role.</li>
+                            </ul>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <table width="90%" align="center" border="0" cellpadding="20">
+                <tbody>
+                    <tr>
+                        <td style="padding:20px;width:25%;vertical-align:middle">
+                            <img src="images/KRS.jpg" alt="KUET Research Society logo" style="display:block; width:100%; max-width:210px; margin:0 auto;">
+                        </td>
+                        <td style="width:70%;vertical-align:middle;">
+                            <b>KUET Research Society</b>
+                            <br><br> <em><b>Member Secretary</b></em>
+                            <br> Jan 2025 – Aug 2026
+                            <ul style="margin-top:8px; margin-bottom:16px; padding-left:22px;">
+                                <li>Coordinated research events for ECE students.</li>
+                                <li>Managed committee communication and organizational records.</li>
+                                <li>Volunteered at the society’s Three Minute Thesis event in 2025.</li>
+                            </ul>
+                            <em><b>Member (ECE)</b></em>
+                            <br> Jun 2024 – Jan 2025
+                            <ul style="margin-top:8px; margin-bottom:0; padding-left:22px;">
+                                <li>Participated in student research activities.</li>
+                            </ul>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <table width="90%" align="center" border="0" cellpadding="20">
+                <tbody>
+                    <tr>
+                        <td style="padding:20px;width:25%;vertical-align:middle">
+                            <img src="images/ieee logo.jpg" alt="IEEE Student Branch logo" style="display:block; width:100%; max-width:210px; margin:0 auto;">
+                        </td>
+                        <td style="width:70%;vertical-align:middle;">
+                            <b>IEEE Student Branch, KUET</b>
+                            <br><br> <em><b>Webmaster</b></em>
+                            <br> Sep 2025 – Aug 2026
+                            <br> Maintained the branch website and published updates on student events and programs.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <table width="90%" align="center" border="0" cellpadding="20">
+                <tbody>
+                    <tr>
+                        <td style="padding:20px;width:25%;vertical-align:middle">
+                            <img src="images/ict logo.jpg" alt="ICT Olympiad Bangladesh logo" style="display:block; width:100%; max-width:210px; margin:0 auto;">
+                        </td>
+                        <td style="width:70%;vertical-align:middle;">
+                            <b>ICT Olympiad Bangladesh (Season 3)</b>
+                            <br><br> <em><b>Campus Ambassador &amp; Co-Leader</b></em>
+                            <br> 2025
+                            <ul style="margin-top:8px; margin-bottom:0; padding-left:22px;">
+                                <li>Represented KUET during Season 3 and coordinated campus outreach for the competition.</li>
+                            </ul>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+                <tbody>
+                    <tr>
+                        <td>
+                            <heading>Miscellaneous</heading>
+                            <ul>
+                                <li style="text-align:justify;">I've been fortunate to be surrounded by supportive friends, collaborators, and mentors, which has helped me develop a positive and optimistic outlook on both life and work. I genuinely value meaningful connections if someone is going through a difficult time, I'm always open to listening and offering support.</li>
+                                <li style="text-align:justify;">I enjoy taking on new challenges and stepping outside my comfort zone. Adapting to new environments comes naturally to me, and I see every new experience as an opportunity to grow and improve myself.</li>
+                                <li style="text-align:justify;">Outside of academics, I enjoy playing football, volleyball, and swimming. I also love meeting new people and building connections from diverse backgrounds.</li>
+                            <li style="text-align:justify;">I have solved over 200 programming problems across platforms including Codeforces, LeetCode and AtCoder.</li>
+                            <li style="text-align:justify;">In 2024, I volunteered with TRY KUET to raise funds and distribute essential supplies during flood relief efforts.</li>
+                            </ul>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            </table>
+            </td>
+            </tr>
+            </table>
+<dialog id="diagram-view" aria-label="Publication diagram" style="width:max-content;max-width:94vw;max-height:95vh;box-sizing:border-box;border:1px solid #8a8a8a;padding:12px">
+<form method="dialog" style="text-align:right"><button type="submit" autofocus>Close</button></form>
+<img alt="" style="display:block;max-width:100%;max-height:82vh;object-fit:contain;margin:6px auto 0">
+</dialog>
+<script>
+const dialog=document.querySelector('#diagram-view');
+const enlarged=dialog.querySelector('img');
+document.querySelectorAll('.open-figure').forEach(button=>{
+    button.addEventListener('click',()=>{
+        const thumbnail=button.querySelector('img');
+        enlarged.src=thumbnail.currentSrc || thumbnail.src;
+        enlarged.alt=thumbnail.alt;
+        dialog.showModal();
+    });
+});
+</script>
+</body>
+
+</html>
