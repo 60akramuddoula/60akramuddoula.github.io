@@ -124,9 +124,15 @@
 
         @media screen and (max-width: 768px) {
             /* Use the logo cells' padding without moving the text column. */
-            .internship-logo {
+            .organization-logo {
                 width: calc(100% + 40px) !important;
                 margin: -20px !important;
+            }
+
+            /* The KRS artwork has a wide, uneven white border. */
+            .krs-logo {
+                clip-path: inset(15% 11% 14% 18%);
+                transform: translate(-5%, -1%) scale(1.4);
             }
 
             .education-logo {
@@ -476,7 +482,7 @@
                                         <tbody>
                                             <tr>
                                                 <td style="padding:20px;width:25%;vertical-align:middle">
-                                                    <img class="internship-logo" src="images/code alpha.jpeg" alt="CodeAlpha logo" style="display:block; width:100%; max-width:210px; margin:0 auto;">
+                                                    <img class="organization-logo" src="images/code alpha.jpeg" alt="CodeAlpha logo" style="display:block; width:100%; max-width:210px; margin:0 auto;">
                                                 </td>
                                                 <td style="width:70%;vertical-align:middle;">
                                                     <a href="https://www.codealpha.tech/" target="_blank"><b>CodeAlpha Internship Program</b></a>
@@ -541,7 +547,7 @@
                 <tbody>
                     <tr>
                         <td style="padding:20px;width:25%;vertical-align:middle">
-                            <img src="images/durbar logo.png" alt="Durbar logo" style="display:block; width:100%; max-width:210px; margin:0 auto;">
+                            <img class="organization-logo" src="images/durbar logo.png" alt="Durbar logo" style="display:block; width:100%; max-width:210px; margin:0 auto;">
                         </td>
                         <td style="width:70%;vertical-align:middle;">
                             <a href="https://web.facebook.com/TeamDurbar.KUETMarsRover" target="_blank"><b>KUET Mars Rover - Team Durbar</b></a>
@@ -565,7 +571,7 @@
                 <tbody>
                     <tr>
                         <td style="padding:20px;width:25%;vertical-align:middle">
-                            <img src="images/KRS.jpg" alt="KUET Research Society logo" style="display:block; width:100%; max-width:210px; margin:0 auto;">
+                            <img class="organization-logo krs-logo" src="images/KRS.jpg" alt="KUET Research Society logo" style="display:block; width:100%; max-width:210px; margin:0 auto;">
                         </td>
                         <td style="width:70%;vertical-align:middle;">
                             <b>KUET Research Society</b>
@@ -590,7 +596,7 @@
                 <tbody>
                     <tr>
                         <td style="padding:20px;width:25%;vertical-align:middle">
-                            <img src="images/ieee logo.jpg" alt="IEEE Student Branch logo" style="display:block; width:100%; max-width:210px; margin:0 auto;">
+                            <img class="organization-logo" src="images/ieee logo.jpg" alt="IEEE Student Branch logo" style="display:block; width:100%; max-width:210px; margin:0 auto;">
                         </td>
                         <td style="width:70%;vertical-align:middle;">
                             <b>IEEE Student Branch, KUET</b>
@@ -606,7 +612,7 @@
                 <tbody>
                     <tr>
                         <td style="padding:20px;width:25%;vertical-align:middle">
-                            <img src="images/ict logo.jpg" alt="ICT Olympiad Bangladesh logo" style="display:block; width:100%; max-width:210px; margin:0 auto;">
+                            <img class="organization-logo" src="images/ict logo.jpg" alt="ICT Olympiad Bangladesh logo" style="display:block; width:100%; max-width:210px; margin:0 auto;">
                         </td>
                         <td style="width:70%;vertical-align:middle;">
                             <b>ICT Olympiad Bangladesh (Season 3)</b>
