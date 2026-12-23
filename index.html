@@ -123,6 +123,32 @@
         }
 
         @media screen and (max-width: 768px) {
+            .profile-intro,
+            .profile-intro > tbody {
+                display: block;
+            }
+
+            .profile-intro tr {
+                display: flex;
+                flex-direction: column-reverse;
+            }
+
+            .profile-intro td {
+                width: auto !important;
+                max-width: none !important;
+                padding-block: 0 !important;
+            }
+
+            .profile-intro img {
+                display: block;
+                width: clamp(88px, 26vw, 108px) !important;
+                aspect-ratio: 1;
+                object-fit: cover;
+                margin: 16px auto 0 !important;
+                border-radius: 50%;
+                box-shadow: 0 0 0 2px white, 0 0 0 3px #aac4dd;
+            }
+
             .publication-list,
             .publication-list > tbody,
             .publication-list > tbody > tr,
@@ -156,7 +182,7 @@
         <tbody>
             <tr style="padding:0px">
                 <td style="padding:0px">
-                    <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+                    <table class="profile-intro" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
                         <tbody>
                             <tr style="padding:0px">
                                 <td style="padding:2.5%;width:65%;vertical-align:middle">
