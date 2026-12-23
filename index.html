@@ -121,6 +121,33 @@
             visibility: visible;
             transform: translateX(-50%) translateY(0);
         }
+
+        @media screen and (max-width: 768px) {
+            .publication-list,
+            .publication-list > tbody,
+            .publication-list > tbody > tr,
+            .publication-list > tbody > tr > td {
+                display: block;
+            }
+
+            /* Override the inline column widths and spacing only on small screens. */
+            .publication-list td {
+                width: auto !important;
+                overflow-wrap: anywhere;
+            }
+
+            .publication-list td:first-child {
+                padding-bottom: 14px !important;
+            }
+
+            .publication-list td:last-child {
+                padding-top: 0 !important;
+            }
+
+            .publication-list .open-figure img {
+                aspect-ratio: auto !important;
+            }
+        }
     </style>
 </head>
 
@@ -224,7 +251,7 @@
 
                         </tbody>
                     </table>
-                    <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+                    <table class="publication-list" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
                         <tbody>
 
                             <tr id="dysarthria" style="vertical-align:left;">
