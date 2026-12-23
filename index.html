@@ -123,6 +123,20 @@
         }
 
         @media screen and (max-width: 768px) {
+            /* Use the logo cells' padding without moving the text column. */
+            .internship-logo {
+                width: calc(100% + 40px) !important;
+                margin: -20px !important;
+            }
+
+            .education-logo {
+                display: block;
+                position: relative;
+                left: 50%;
+                transform: translateX(-50%);
+                width: min(calc(100% + 28px), 112px);
+            }
+
             .profile-intro,
             .profile-intro > tbody {
                 display: block;
@@ -462,7 +476,7 @@
                                         <tbody>
                                             <tr>
                                                 <td style="padding:20px;width:25%;vertical-align:middle">
-                                                    <img src="images/code alpha.jpeg" alt="CodeAlpha logo" style="display:block; width:100%; max-width:210px; margin:0 auto;">
+                                                    <img class="internship-logo" src="images/code alpha.jpeg" alt="CodeAlpha logo" style="display:block; width:100%; max-width:210px; margin:0 auto;">
                                                 </td>
                                                 <td style="width:70%;vertical-align:middle;">
                                                     <a href="https://www.codealpha.tech/" target="_blank"><b>CodeAlpha Internship Program</b></a>
@@ -487,7 +501,7 @@
                 <tbody>
 
                     <tr>
-                        <td style="padding:20px;width:25%;vertical-align:middle"><img src="images/kuet logo.png" width="70%"></td>
+                        <td style="padding:20px;width:25%;vertical-align:middle"><img class="education-logo" src="images/kuet logo.png" width="70%"></td>
                         <td width="70%" valign="center">
                             <a href="https://kuet.ac.bd/" target="_blank"><b>Khulna University of Engineering &amp; Technology (KUET)</b></a>
                             <br> Khulna-9203, Bangladesh
